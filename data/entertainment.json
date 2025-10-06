@@ -1,0 +1,22 @@
+[
+    {
+        "question": "What famous film features a character named Jack Dawson?",
+        "choices": ["Titanic", "The Matrix", "Inception", "Avatar"],
+        "answer": "Titanic"
+    },
+    {
+        "question": "Which band released the album 'The Dark Side of the Moon'?",
+        "choices": ["The Beatles", "Led Zeppelin", "Pink Floyd", "Queen"],
+        "answer": "Pink Floyd"
+    },
+    {
+        "question": "Who is the author of the 'Harry Potter' series?",
+        "choices": ["J.R.R. Tolkien", "J.K. Rowling", "George R.R. Martin", "C.S. Lewis"],
+        "answer": "J.K. Rowling"
+    },
+    {
+        "question": "Which was the first Bollywood film to win a Filmfare Award?",
+        "options": ["Mother India", "Do Bigha Zamin", "Mughal-e-Azam", "Awaara"],
+        "answer": "Do Bigha Zamin"
+    }
+]

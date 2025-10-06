@@ -1,0 +1,22 @@
+[
+    {
+        "question": "What does CSS stand for?",
+        "choices": ["Creative Style Sheets", "Cascading Style Sheets", "Computer Style Sheets", "Colorful Style Sheets"],
+        "answer": "Cascading Style Sheets"
+    },
+    {
+        "question": "Which company developed the React JavaScript library?",
+        "choices": ["Google", "Microsoft", "Facebook", "Twitter"],
+        "answer": "Facebook"
+    },
+    {
+        "question": "What does API stand for?",
+        "choices": ["Application Programming Interface", "Applied Programming Internet", "Advanced Programming Interface", "Application Protocol Interface"],
+        "answer": "Application Programming Interface"
+    },
+    {
+        "question": "What is the main purpose of a database?",
+        "choices": ["To store and manage data", "To design web pages", "To create graphics", "To compile code"],
+        "answer": "To store and manage data"
+    }
+]

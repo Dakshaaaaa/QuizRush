@@ -1,0 +1,22 @@
+[
+    {
+        "question": "What is the chemical symbol for gold?",
+        "choices": ["Ag", "Au", "Fe", "Cu"],
+        "answer": "Au"
+    },
+    {
+        "question": "What is the process of a liquid turning into a gas?",
+        "choices": ["Condensation", "Sublimation", "Evaporation", "Freezing"],
+        "answer": "Evaporation"
+    },
+    {
+        "question": "What planet is known as the Red Planet?",
+        "choices": ["Earth", "Mars", "Jupiter", "Venus"],
+        "answer": "Mars"
+    },
+    {
+        "question": "What is the powerhouse of the cell?",
+        "choices": ["Nucleus", "Mitochondria", "Ribosome", "Endoplasmic Reticulum"],
+        "answer": "Mitochondria"
+    }
+]
