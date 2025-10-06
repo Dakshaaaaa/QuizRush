@@ -15,7 +15,7 @@ A stylish, responsive, and dynamic quiz application built with HTML, CSS, and Ja
 * **Responsive Design:** The layout is optimized for excellent viewing and interaction on both desktop and mobile devices.
 * **Post-Quiz Encouragement:** Displays a final score with a customized message based on performance.
 
-### Installation
+## ⚙️ Installation
 
 1.  **Clone the repository:**
     ```bash
